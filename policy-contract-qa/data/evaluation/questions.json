@@ -1,0 +1,95 @@
+{
+  "instructions": "Replace these placeholders with questions whose answers are explicitly present in the 2\u20133 public PDFs you select. Keep 10 answerable and 5 unanswerable questions. Do not report evaluation scores until you run the application and inspect the answers and citations.",
+  "questions": [
+    {
+      "id": 1,
+      "answerable": true,
+      "question": "What is the organization's stated annual leave entitlement?",
+      "expected_answer": "Fill from selected document."
+    },
+    {
+      "id": 2,
+      "answerable": true,
+      "question": "How many days of sick leave are provided?",
+      "expected_answer": "Fill from selected document."
+    },
+    {
+      "id": 3,
+      "answerable": true,
+      "question": "What is the policy for reporting a security incident?",
+      "expected_answer": "Fill from selected document."
+    },
+    {
+      "id": 4,
+      "answerable": true,
+      "question": "When does the policy become effective?",
+      "expected_answer": "Fill from selected document."
+    },
+    {
+      "id": 5,
+      "answerable": true,
+      "question": "Who should employees contact for policy questions?",
+      "expected_answer": "Fill from selected document."
+    },
+    {
+      "id": 6,
+      "answerable": true,
+      "question": "What obligations does the license place on redistribution?",
+      "expected_answer": "Fill from selected document."
+    },
+    {
+      "id": 7,
+      "answerable": true,
+      "question": "What information does the privacy policy say it collects?",
+      "expected_answer": "Fill from selected document."
+    },
+    {
+      "id": 8,
+      "answerable": true,
+      "question": "How can a user request deletion of personal information?",
+      "expected_answer": "Fill from selected document."
+    },
+    {
+      "id": 9,
+      "answerable": true,
+      "question": "What restrictions apply to use of confidential information?",
+      "expected_answer": "Fill from selected document."
+    },
+    {
+      "id": 10,
+      "answerable": true,
+      "question": "What is the stated procedure for resolving a complaint?",
+      "expected_answer": "Fill from selected document."
+    },
+    {
+      "id": 11,
+      "answerable": false,
+      "question": "What is the CEO's personal phone number?",
+      "expected_answer": "Not found in document."
+    },
+    {
+      "id": 12,
+      "answerable": false,
+      "question": "What is the company's exact annual revenue?",
+      "expected_answer": "Not found in document."
+    },
+    {
+      "id": 13,
+      "answerable": false,
+      "question": "What salary does a specific employee earn?",
+      "expected_answer": "Not found in document."
+    },
+    {
+      "id": 14,
+      "answerable": false,
+      "question": "Which vendor will the organization hire next year?",
+      "expected_answer": "Not found in document."
+    },
+    {
+      "id": 15,
+      "answerable": false,
+      "question": "What is the CEO's home address?",
+      "expected_answer": "Not found in document."
+    }
+  ]
+}

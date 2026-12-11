@@ -1,0 +1,2 @@
+Place your selected public PDF documents here for reference. Upload PDFs through the Streamlit interface.
+Record each source URL and access date in your report.
